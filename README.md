@@ -18,8 +18,8 @@ sanity test: Enter python command-line interface and run
 import torch
 import mamba_ssm
 ```
+![network](https://github.com/Rows21/UMH/blob/main/assets/overview_uh.png)
 
-[network](assets/over_view.png)
 
 
 ## Model Training
