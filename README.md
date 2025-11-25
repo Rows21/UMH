@@ -1,17 +1,15 @@
-# [U-Mamba](https://wanglab.ai/u-mamba.html)
+# [UMH](https://arxiv.org/abs/2511.03260)
 
-Official repository for U-Mamba: Enhancing Long-range Dependency for Biomedical Image Segmentation.
-Welcome to join our [mailing list](https://forms.gle/bLxGb5SEpdLCUChQ7) to get updates.
+Official repository for UMH: Enhancing Medical Image Segmentation via Heat Conduction Equation.
 
 ## Installation 
+Requirements: `Ubuntu 22.04`, `CUDA 12.8`
 
-Requirements: `Ubuntu 20.04`, `CUDA 11.8`
-
-1. Create a virtual environment: `conda create -n umamba python=3.10 -y` and `conda activate umamba `
-2. Install [Pytorch](https://pytorch.org/get-started/previous-versions/#linux-and-windows-4) 2.0.1: `pip install torch==2.0.1 torchvision==0.15.2 --index-url https://download.pytorch.org/whl/cu118`
+1. Create a virtual environment: `conda create -n UMH python=3.11 -y` and `conda activate UMH `
+2. Install [Pytorch](https://pytorch.org/get-started/previous-versions/#linux-and-windows-4) 2.4.1: `pip install torch==2.4.1 torchvision==0.19 --index-url https://download.pytorch.org/whl/cu128`
 3. Install [Mamba](https://github.com/state-spaces/mamba): `pip install causal-conv1d>=1.2.0` and `pip install mamba-ssm --no-cache-dir`
-4. Download code: `git clone https://github.com/bowang-lab/U-Mamba`
-5. `cd U-Mamba/umamba` and run `pip install -e .`
+4. Download code: `git clone https://github.com/Rows21/UMH`
+5. `cd UMH/umamba` and run `pip install -e .`
 
 
 sanity test: Enter python command-line interface and run
