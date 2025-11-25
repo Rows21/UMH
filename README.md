@@ -101,11 +101,11 @@ nnUNet_results = join(base, 'nnUNet_results') # or change to os.environ.get('nnU
 ## Paper
 
 ```
-@article{U-Mamba,
-    title={U-Mamba: Enhancing Long-range Dependency for Biomedical Image Segmentation},
-    author={Ma, Jun and Li, Feifei and Wang, Bo},
-    journal={arXiv preprint arXiv:2401.04722},
-    year={2024}
+@article{wu2025enhancing,
+  title={Enhancing Medical Image Segmentation via Heat Conduction Equation},
+  author={Wu, Rong and Yu, Yim-Sang},
+  journal={arXiv preprint arXiv:2511.03260},
+  year={2025}
 }
 ```
 
