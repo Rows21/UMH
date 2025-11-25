@@ -19,7 +19,7 @@ import torch
 import mamba_ssm
 ```
 
-![network](assets/over_view.png)
+[network](assets/over_view.png)
 
 
 ## Model Training
